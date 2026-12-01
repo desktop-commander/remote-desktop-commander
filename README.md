@@ -162,7 +162,7 @@ sequenceDiagram
 - **Community:** [Discord](https://discord.gg/kQ27sNnZr7)
 - **Security reports:** see [SECURITY.md](SECURITY.md)
 - **Privacy policy:** [Remote Desktop Commander privacy policy](https://legal.desktopcommander.app/#/remote_privacy_policy) · **Terms of service:** [legal.desktopcommander.app](https://legal.desktopcommander.app/#/terms_of_service)
-- **License:** [LICENSE](LICENSE) — this repository holds docs and manifests only; the hosted service is proprietary
+- **License:** [MIT](LICENSE) for the docs, manifests and assets in this repository. The hosted service is proprietary and its code is not here. The license does not grant use of the Desktop Commander name or logo as your own brand.
 
 ## Related
 

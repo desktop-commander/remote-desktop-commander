@@ -1,19 +1,21 @@
-Copyright (c) 2026 SIA Desktop Commander. All rights reserved.
+MIT License
 
-The documentation, manifests, and brand assets in this repository are
-published for reference so that users and software directories can discover,
-evaluate, and connect to the Remote Desktop Commander service. You may view
-and link to these materials. Any other copying, modification, or
-redistribution requires prior written permission.
+Copyright (c) 2026 SIA Desktop Commander
 
-Forking and modifying this repository for the purpose of submitting
-contributions back to it is permitted. Documentation contributions submitted
-via pull request are accepted under these same terms, and by submitting one
-you grant SIA Desktop Commander the right to use, modify, and redistribute
-the contribution as part of this repository.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-The Remote Desktop Commander service itself is proprietary software. This
-repository does not contain its source code and grants no license to it.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-The open-source Desktop Commander local MCP server is licensed separately
-under the MIT License: https://github.com/wonderwhy-er/DesktopCommanderMCP
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

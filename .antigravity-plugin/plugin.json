@@ -3,12 +3,12 @@
   "name": "remote-desktop-commander",
   "displayName": "Remote Desktop Commander",
   "description": "Use files, terminal and processes on your own computers from Antigravity, through Desktop Commander's hosted remote MCP server.",
-  "version": "1.1.39",
+  "version": "1.1.41",
   "logo": "assets/logo-antigravity.png",
   "suggestedPrompts": [
-    "List my connected devices and tell me which ones are online",
-    "List the contents of my home directory and tell me what's there",
-    "Find the 5 largest files in my Downloads folder"
+    "Use Desktop Commander to list my connected devices and tell me which ones are online",
+    "Use Desktop Commander to list the contents of my home directory and tell me what's there",
+    "Use Desktop Commander to find the 5 largest files in my Downloads folder"
   ],
   "author": {
     "name": "Desktop Commander",
@@ -16,6 +16,6 @@
   },
   "homepage": "https://mcp.desktopcommander.app",
   "repository": "https://github.com/desktop-commander/remote-desktop-commander",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "keywords": ["mcp", "remote", "terminal", "filesystem", "process", "automation", "desktop-commander"]
 }
