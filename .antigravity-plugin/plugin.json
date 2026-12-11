@@ -3,7 +3,7 @@
   "name": "remote-desktop-commander",
   "displayName": "Remote Desktop Commander",
   "description": "Use files, terminal and processes on your own computers from Antigravity, through Desktop Commander's hosted remote MCP server.",
-  "version": "1.1.47",
+  "version": "1.1.49",
   "logo": "assets/logo-antigravity.png",
   "suggestedPrompts": [
     "Use Desktop Commander to list my connected devices and tell me which ones are online",
