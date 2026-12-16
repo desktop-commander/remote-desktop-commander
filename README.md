@@ -52,7 +52,7 @@ https://mcp.desktopcommander.app/mcp
 claude mcp add --transport http remote-desktop-commander https://mcp.desktopcommander.app/mcp
 ```
 
-(If you work inside a checkout of this repo, Claude Code also picks up the included [`.mcp.json`](.mcp.json) automatically.)
+(If you work inside a checkout of this repo, Claude Code also picks up the included [`.mcp.json`](https://github.com/desktop-commander/remote-desktop-commander/blob/main/.mcp.json) automatically.)
 
 **ChatGPT** — Settings → Apps & Connectors → Advanced settings → enable **Developer mode** (requires a plan that includes it), then **Create connector** and enter:
 
@@ -121,7 +121,7 @@ Full walkthrough with troubleshooting: [docs/SETUP.md](docs/SETUP.md)
 
 ## Requirements
 
-- Node.js 18 or newer (for `npx`) on each computer you want to control
+- Node.js 22.12 or newer (for `npx`) on each computer you want to control
 - One terminal running the device agent per machine
 - Works on **macOS, Windows, and Linux**
 

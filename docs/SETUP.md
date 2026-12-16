@@ -10,7 +10,7 @@ Setup has two parts: pair the machine the assistant should reach (Step 1), then 
 
 - A **Remote Desktop Commander account** — you'll sign in (or sign up) with Google or email during setup.
 - An **AI assistant that supports remote MCP connectors** (claude.ai, Claude Desktop, Claude Code, ChatGPT, Cursor, VS Code, Gemini CLI, and others).
-- **Node.js 18.0.0 or newer** on the machine you want to control (the `npx` agent runs there). Check with `node --version`.
+- **Node.js 22.12.0 or newer** on the machine you want to control (the `npx` agent runs there). Check with `node --version`.
 
 ## Step 1: Pair the machine you want to control
 
@@ -72,4 +72,4 @@ The [dashboard](https://mcp.desktopcommander.app) lists your connected machines 
 
 **The `remote` command fails to run:**
 
-- Make sure Node.js 18+ is installed on the target machine (`node --version`).
+- Make sure Node.js 22.12+ is installed on the target machine (`node --version`).
