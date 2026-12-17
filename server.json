@@ -15,7 +15,7 @@
       "mimeType": "image/png"
     }
   ],
-  "version": "1.1.51",
+  "version": "1.1.53",
   "remotes": [
     {
       "type": "streamable-http",
